@@ -44,7 +44,6 @@ public class Validators {
    * @return true iff input is a valid Java identifier
    */
   public static boolean isJavaVariableName(String input) {
-    // TODO
-    return false;
+    return input.matches("[a-zA-Z_$][a-zA-Z0-9_$]*");
   }
 }
